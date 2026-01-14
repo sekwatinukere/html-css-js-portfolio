@@ -1,1 +1,1 @@
-Basis Template of my portfolio website using HTML,CSS and JavaScript
+Basis Template For my portfolio website using HTML,CSS and JavaScript
